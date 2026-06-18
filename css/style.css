@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body { color: #222; }
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #0b1f3a;
+}
+
+.logo { color: #fff; font-size: 22px; font-weight: 600; }
+
+nav a {
+  color: #fff;
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-outline {
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 75vh;
+  background: linear-gradient(to right, #061c34, #0b3c6f);
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 54px;
+  animation: fadeIn 1s ease;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #007cc3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* SERVICES */
+.services {
+  padding: 70px;
+  background: #f6f6f6;
+}
+
+.services h2 { margin-bottom: 30px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-left: 4px solid #007cc3;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* ABOUT */
+.about {
+  padding: 70px;
+  max-width: 900px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #0b1f3a;
+  color: #fff;
+  padding: 50px;
+}
+
+/* PROGRAM PAGE */
+.page-hero {
+  background: #0b1f3a;
+  color: #fff;
+  padding: 60px;
+}
+
+.program-list {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.program-card {
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+  background: #061526;
+  color: #fff;
+  padding: 50px 60px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 25px;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header { flex-direction: column; }
+  .hero-text h1 { font-size: 36px; }
+  .stats { flex-direction: column; text-align: center; gap: 20px; }
+}
